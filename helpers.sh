@@ -95,7 +95,7 @@ download_and_extract_vm() {
     mkdir -p "${target}"
     tar xzf "${filepath}" -C "${target}"
   elif [[ "${filepath}" == *".zip" ]]; then
-    unzip "${filepath}" -d "${target}"
+    7z x "${filepath}" -o"${target}"
   elif [[ "${filepath}" == *".dmg" ]]; then
     local volume=$(hdiutil attach "${filepath}" | tail -1 | awk '{print $3}')
     mkdir -p "${target}"
