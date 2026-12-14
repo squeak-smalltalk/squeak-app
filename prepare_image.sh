@@ -35,7 +35,7 @@ download_and_prepare_files() {
     exit 1
   fi
 
-  7z x "${TMP_PATH}/base.zip" -o "${TMP_PATH}/"
+  7z x "${TMP_PATH}/base.zip" -o"${TMP_PATH}"
   mv "${TMP_PATH}/"*.image "${TMP_PATH}/Squeak.image"
   mv "${TMP_PATH}/"*.changes "${TMP_PATH}/Squeak.changes"
   cp "${ICONS_PATH}/balloon.png" "${TMP_PATH}/"
